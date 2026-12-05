@@ -1,4 +1,4 @@
-ENTRY = "Bitcoin grinds higher next: momentum is holding above the week's range, so I expect a push toward the recent high before any pullback — invalid if it closes back below the range low."
+ENTRY = "Bitcoin stays heavy after the sharp drop: expect lower lows first, bounces fade unless it reclaims the breakdown level — invalid above it."
 
 
 def main():
